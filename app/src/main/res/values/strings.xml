@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MusicPlayer</string>
+    <string name="name_music">نام آهنگ</string>
+    <string name="pause">⏸ Pause</string>
+    <string name="play">▶ Play</string>
+    <string name="Play">Play</string>
+    <string name="MusicName">MusicName</string>
+    <string name="btnplay">btnplay</string>
+    <string name="todo">TODO</string>
+    <string name="play_btn">▶</string>
+    <string name="textview">TextView</string>
+    <string name="music_player">Music Player</string>
+</resources>
